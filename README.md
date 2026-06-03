@@ -2,7 +2,7 @@
 
 Een browsergebaseerde trainingsapp waarin zorgprofessionals en studenten moeilijke patiëntgesprekken oefenen met een AI-simulatiepatiënt. De gebruiker voert een gesprek via tekst; een taalmodel (LLM) speelt de patiënt en geeft na afloop een consultanalyse met feedback op empathie, uitleg, de-escalatie en meer.
 
-Dit document beschrijft **hoe het dataverkeer in elkaar zit**, **welke privacyrisico's er zijn** en **waar je op moet letten** als je de app inzet — zeker in een onderwijs- of zorgcontext.
+Deze app mag uitsluitend worden gebruikt voor trainingsdoeleinden met fictieve casuïstiek en zonder persoonsgegevens te delen in de app.
 
 ---
 
@@ -110,19 +110,7 @@ De sleutel staat als platte tekst in `localStorage`. Dat is gangbaar voor dit so
 
 ---
 
-## 5. Aandachtspunten voor inzet in onderwijs (AVG-context)
-
-Als deze app binnen een onderwijsinstelling wordt aangeboden, horen daar enkele governance-overwegingen bij:
-
-- **Doelbinding en grondslag**: leg vast dat de app uitsluitend voor trainingsdoeleinden met fictieve casuïstiek wordt gebruikt.
-- **Geen echte persoonsgegevens**: maak dit tot een harde gebruiksregel en herhaal het in instructies.
-- **Verwerker buiten de EU**: beoordeel of het versturen van (zelfs fictieve) gespreksdata naar een Amerikaanse aanbieder past binnen het databeleid van de instelling. Betrek hierbij de functionaris gegevensbescherming (FG) en, indien relevant, een DPIA.
-- **Sleutelbeheer**: bepaal wie sleutels aanmaakt en beheert. Een gedeelde institutionele sleutel met limiet is beheersbaarder dan losse persoonlijke sleutels, maar vraagt om duidelijke afspraken.
-- **Alternatief zonder dataverkeer**: voor groepen waar databescherming zwaar weegt, is de **offline versie** (`patientsim.html`) een veiliger startpunt, omdat die geen enkele data naar buiten stuurt.
-
----
-
-## 6. Disclaimer over de inhoud
+## 5. Disclaimer over de inhoud
 
 PatientSim is een **trainingssimulatie**, geen medisch hulpmiddel. De app:
 
