@@ -122,7 +122,7 @@ Laat scenario's en de inzet ervan toetsen door medische docenten voordat de app 
 
 ---
 
-## 7. Bestanden in deze repo
+## 6. Bestanden in deze repo
 
 | Bestand | Omschrijving | Internet nodig? | API-sleutel nodig? |
 |---|---|---|---|
@@ -131,7 +131,7 @@ Laat scenario's en de inzet ervan toetsen door medische docenten voordat de app 
 
 ---
 
-## 8. Gebruik
+## 7. Gebruik
 
 1. Open `patientsim-ai.html` in een moderne browser (of host het via GitHub Pages).
 2. Kies bovenaan een aanbieder (Anthropic of OpenAI) en volg het uitklapblok "Hoe kom ik aan een sleutel?".
